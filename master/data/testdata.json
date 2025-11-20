@@ -1,0 +1,8 @@
+{
+  "documents": [
+    {"id": "doc_1", "content": "The mitochondria is the powerhouse of the cell.", "type": "bio"},
+    {"id": "doc_2", "content": "Newton's first law of motion states...", "type": "physics"},
+    {"id": "doc_3", "content": "Python is a high-level programming language.", "type": "cs"}
+  ]
+}
+
